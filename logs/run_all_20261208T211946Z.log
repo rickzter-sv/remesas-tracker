@@ -1,0 +1,84 @@
+[2026-12-08T21:19:46.396491+00:00] === Iniciando Remitly (remitly.py) ===
+[2026-12-08T21:19:48.052943+00:00]   [Remitly] US->SV: 12 observaciones insertadas desde https://www.remitly.com/us/en/el-salvador/pricing
+[2026-12-08T21:19:48.052987+00:00]   [Remitly]   Evidencia: evidence/remitly_us_20261208T211947Z.html (sha256=74bcb23466a376b28f8eb60e6676adc5a2ce390d8dc165918fc009a44a0e379a)
+[2026-12-08T21:19:48.052991+00:00]   [Remitly] CA->SV: 12 observaciones insertadas desde https://www.remitly.com/ca/en/el-salvador/pricing
+[2026-12-08T21:19:48.052994+00:00]   [Remitly]   Evidencia: evidence/remitly_ca_20261208T211947Z.html (sha256=e2cd5680c6871b206d14d8fb9fd08dc8eeea68f42aae7c819d19a78940c2179c)
+[2026-12-08T21:19:48.052999+00:00] OK Remitly: 24 observaciones nuevas
+[2026-12-08T21:19:48.053061+00:00] === Iniciando Western Union (western_union.py) ===
+[2026-12-08T21:21:10.990284+00:00]   [Western Union] US->SV $100: 5 observaciones insertadas. Evidencia: evidence/western_union_us_100_20261208T212001Z.jpg (sha256=dbdd60006f39d53f24dc1c7a511b1d012ce592f872a1911225692003a47eb0d7)
+[2026-12-08T21:21:10.990335+00:00]   [Western Union] US->SV $200: 5 observaciones insertadas. Evidencia: evidence/western_union_us_200_20261208T212018Z.jpg (sha256=9df069365a5c264ea6b2107a1ea06731b3e61476d4b18255c683e2fd38b317f4)
+[2026-12-08T21:21:10.990347+00:00]   [Western Union] US->SV $500: 5 observaciones insertadas. Evidencia: evidence/western_union_us_500_20261208T212035Z.jpg (sha256=e550fa2e90b31d42b6fb4c6e2dd9b060859cc9c17b04b0dbe806e4b98dd9f55f)
+[2026-12-08T21:21:10.990367+00:00] FALLO Western Union: codigo de salida 1:   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("[role=\"dialog\"]").last to be visible
+    34 × locator resolved to hidden <div role="dialog" tabindex="-1" aria-modal="true" class="modal-overlay" data-modal-element-overlay="" data-modal-close-button-parent="">…</div>
+[2026-12-08T21:21:10.990407+00:00] === Iniciando Ria Money Transfer (ria.py) ===
+[2026-12-08T21:23:11.530127+00:00]   [Ria Money Transfer] Intento 1/3 fallo para corredor US->SV: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+[2026-12-08T21:23:11.530180+00:00]   [Ria Money Transfer] Call log:
+[2026-12-08T21:23:11.530184+00:00]   [Ria Money Transfer]   - waiting for get_by_role("button", name="Select Destination")
+[2026-12-08T21:23:11.530187+00:00]   [Ria Money Transfer] . Reintentando en 5s...
+[2026-12-08T21:23:11.530190+00:00]   [Ria Money Transfer] Intento 2/3 fallo para corredor US->SV: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+[2026-12-08T21:23:11.530193+00:00]   [Ria Money Transfer] Call log:
+[2026-12-08T21:23:11.530196+00:00]   [Ria Money Transfer]   - waiting for get_by_role("button", name="Select Destination")
+[2026-12-08T21:23:11.530198+00:00]   [Ria Money Transfer] . Reintentando en 10s...
+[2026-12-08T21:23:11.530201+00:00]   [Ria Money Transfer] US->SV $100 (Bank): 1 observacion insertada. Evidencia: evidence/ria_us_bank_account_100_20261208T212156Z.jpg (sha256=a311191f21c81943f162f1d159bd6a24f69406943dc9e1b6284bfc41e337111e)
+[2026-12-08T21:23:11.530205+00:00]   [Ria Money Transfer] US->SV $100 (Credit card): 1 observacion insertada. Evidencia: evidence/ria_us_credit_card_100_20261208T212158Z.jpg (sha256=2944fb5fefdfa0688be594182d527c9c2989340cdcf3bec53b5dc601ea7e1635)
+[2026-12-08T21:23:11.530218+00:00]   [Ria Money Transfer] US->SV $100 (Debit card): 1 observacion insertada. Evidencia: evidence/ria_us_debit_card_100_20261208T212201Z.jpg (sha256=bb6f3db225d53b614b7d6bd54739ca0184e50e6430891ed8f233734baddcd763)
+[2026-12-08T21:23:11.530220+00:00]   [Ria Money Transfer] US->SV $100 (Cash): 1 observacion insertada. Evidencia: evidence/ria_us_cash_100_20261208T212203Z.jpg (sha256=77fc173a35c0c40df65b37eb5bac1eaf521bffd4dccb75b52513f6892eaac846)
+[2026-12-08T21:23:11.530223+00:00]   [Ria Money Transfer] US->SV $200 (Bank): 1 observacion insertada. Evidencia: evidence/ria_us_bank_account_200_20261208T212207Z.jpg (sha256=93f498aff549cf3c59b2f603987e330060992f693cd8be9c38949594bae00a29)
+[2026-12-08T21:23:11.530225+00:00]   [Ria Money Transfer] US->SV $200 (Credit card): 1 observacion insertada. Evidencia: evidence/ria_us_credit_card_200_20261208T212209Z.jpg (sha256=c19edb7849384bb1ec0dae4fb56874ececdee160671a2e25b132774d1c35a283)
+[2026-12-08T21:23:11.530228+00:00]   [Ria Money Transfer] US->SV $200 (Debit card): 1 observacion insertada. Evidencia: evidence/ria_us_debit_card_200_20261208T212211Z.jpg (sha256=38c06fd404c3c7426bf10f9c2326da6af705126baafc98c3c606e7dace8c3df5)
+[2026-12-08T21:23:11.530230+00:00]   [Ria Money Transfer] US->SV $200 (Cash): 1 observacion insertada. Evidencia: evidence/ria_us_cash_200_20261208T212214Z.jpg (sha256=bfe409c6ec391558e2f3becc9b5175f7b766a3b41dfe759c9a32a4a82908780e)
+[2026-12-08T21:23:11.530233+00:00]   [Ria Money Transfer] US->SV $500 (Bank): 1 observacion insertada. Evidencia: evidence/ria_us_bank_account_500_20261208T212217Z.jpg (sha256=a7b9d4927de6094bdb780c73acf3dff472e9027b5f9e3c85268bab41fe05a946)
+[2026-12-08T21:23:11.530235+00:00]   [Ria Money Transfer] US->SV $500 (Credit card): 1 observacion insertada. Evidencia: evidence/ria_us_credit_card_500_20261208T212220Z.jpg (sha256=231f775bca8629dfac5deded68e58aafa3b0483bd47e3f82fb8e4ff09ef3d6e8)
+[2026-12-08T21:23:11.530237+00:00]   [Ria Money Transfer] US->SV $500 (Debit card): 1 observacion insertada. Evidencia: evidence/ria_us_debit_card_500_20261208T212222Z.jpg (sha256=9cf518cc7b916e7cd01250696a5bd3179b9fa95126e850f4b2fa07f36681766e)
+[2026-12-08T21:23:11.530239+00:00]   [Ria Money Transfer] US->SV $500 (Cash): fuera de rango valido, se omite (no se inserta fila).
+[2026-12-08T21:23:11.530241+00:00]   [Ria Money Transfer] Intento 1/3 fallo para corredor CA->SV: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+[2026-12-08T21:23:11.530244+00:00]   [Ria Money Transfer] Call log:
+[2026-12-08T21:23:11.530246+00:00]   [Ria Money Transfer]   - waiting for get_by_role("button", name="Select Destination")
+[2026-12-08T21:23:11.530248+00:00]   [Ria Money Transfer] . Reintentando en 5s...
+[2026-12-08T21:23:11.530250+00:00]   [Ria Money Transfer] Intento 2/3 fallo para corredor CA->SV: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+[2026-12-08T21:23:11.530253+00:00]   [Ria Money Transfer] Call log:
+[2026-12-08T21:23:11.530255+00:00]   [Ria Money Transfer]   - waiting for get_by_role("button", name="Select Destination")
+[2026-12-08T21:23:11.530257+00:00]   [Ria Money Transfer] . Reintentando en 10s...
+[2026-12-08T21:23:11.530272+00:00] FALLO Ria Money Transfer: codigo de salida 1:            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/frame.py", line 587, in click
+    return await self._channel.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="Select Destination")
+[2026-12-08T21:23:11.530326+00:00] === Iniciando Xoom (a PayPal service) (xoom.py) ===
+[2026-12-08T21:23:36.245873+00:00]   [Xoom (a PayPal service)] US->SV $100: 15 observaciones insertadas. Evidencia: evidence/xoom_us_100_20261208T212316Z.jpg (sha256=54df752ae438aece307006ba172205e6004491bba8b704384ad2adacb29b3ac5)
+[2026-12-08T21:23:36.245918+00:00]   [Xoom (a PayPal service)] US->SV $200: 15 observaciones insertadas. Evidencia: evidence/xoom_us_200_20261208T212319Z.jpg (sha256=9fff0ba9f5a2b517406e5a19424cca526ff4dd0df66949882482f282b3641c14)
+[2026-12-08T21:23:36.245922+00:00]   [Xoom (a PayPal service)] US->SV $500: 15 observaciones insertadas. Evidencia: evidence/xoom_us_500_20261208T212322Z.jpg (sha256=1aa91f1df7fb78c09a98648f8d34db799f0bc4b83e25a8ec3eaf9fc328bfde56)
+[2026-12-08T21:23:36.245925+00:00]   [Xoom (a PayPal service)] CA->SV $100: 8 observaciones insertadas. Evidencia: evidence/xoom_ca_100_20261208T212328Z.jpg (sha256=86dd9700138a81d24796641c80af1cf36c8edd689960731ae4ee5d541edf2a46)
+[2026-12-08T21:23:36.245927+00:00]   [Xoom (a PayPal service)] CA->SV $200: 8 observaciones insertadas. Evidencia: evidence/xoom_ca_200_20261208T212332Z.jpg (sha256=5ba1135b5dbfa1ba533cfa1bc58343ba201ceea8059665425c93e488fdc3f095)
+[2026-12-08T21:23:36.245930+00:00]   [Xoom (a PayPal service)] CA->SV $500: 8 observaciones insertadas. Evidencia: evidence/xoom_ca_500_20261208T212335Z.jpg (sha256=c960f6b7d5feaf5ba644921d597d89f0050a557fe0e848c6981bf478e3bdef5d)
+[2026-12-08T21:23:36.245934+00:00] OK Xoom (a PayPal service): 69 observaciones nuevas
+[2026-12-08T21:23:36.245968+00:00] === Iniciando RemitBee (remitbee.py) ===
+[2026-12-08T21:23:44.910170+00:00]   [RemitBee] CA->SV $100: 4 observaciones insertadas. Evidencia: evidence/remitbee_ca_100_20261208T212339Z.jpg (sha256=74bb054064376e37b07d6300370df0f80bdb0f5125c37e9c31a56f986c8f2465)
+[2026-12-08T21:23:44.910216+00:00]   [RemitBee] CA->SV $200: 4 observaciones insertadas. Evidencia: evidence/remitbee_ca_200_20261208T212342Z.jpg (sha256=473e28c1fb9eb6f2c2c94ddd6e4495e3debced322189450433c419f6e91de57a)
+[2026-12-08T21:23:44.910220+00:00]   [RemitBee] CA->SV $500: 4 observaciones insertadas. Evidencia: evidence/remitbee_ca_500_20261208T212344Z.jpg (sha256=7cc40bb3dfb97f6b29c7b5e394af0781b6dc0c344abb3c56cd1b28b28205113b)
+[2026-12-08T21:23:44.910229+00:00] OK RemitBee: 12 observaciones nuevas
+
+RECORDATORIO: MoneyGram sigue pendiente de muestreo manual (operators.requires_manual_sampling=1) -- su sitio bloquea automatizacion de forma explicita (ver operators.notes, confirmado 2026-08-01). Este orquestador NO lo corre ni lo intenta: no existe collectors/moneygram.py a proposito.
