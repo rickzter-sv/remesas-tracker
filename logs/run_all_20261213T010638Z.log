@@ -1,0 +1,64 @@
+[2026-12-13T01:06:38.750034+00:00] === Iniciando Remitly (remitly.py) ===
+[2026-12-13T01:06:40.214114+00:00]   [Remitly] US->SV: 12 observaciones insertadas desde https://www.remitly.com/us/en/el-salvador/pricing
+[2026-12-13T01:06:40.214150+00:00]   [Remitly]   Evidencia: evidence/remitly_us_20261213T010639Z.html (sha256=60c6c86b3a188200f3abf5b44d192b26ec7fc23d98f0c74c3c0ea6462fffbe50)
+[2026-12-13T01:06:40.214156+00:00]   [Remitly] CA->SV: 12 observaciones insertadas desde https://www.remitly.com/ca/en/el-salvador/pricing
+[2026-12-13T01:06:40.214160+00:00]   [Remitly]   Evidencia: evidence/remitly_ca_20261213T010640Z.html (sha256=e448864614655648904bcfb8d51c725c036ec7d1101f59afdc61d99a24a0112f)
+[2026-12-13T01:06:40.214166+00:00] OK Remitly: 24 observaciones nuevas
+[2026-12-13T01:06:40.214191+00:00] === Iniciando Western Union (western_union.py) ===
+[2026-12-13T01:08:10.445804+00:00]   [Western Union] US->SV $100: 5 observaciones insertadas. Evidencia: evidence/western_union_us_100_20261213T010652Z.jpg (sha256=1e5a1d14a997be7cfa230fea3f25b7d3913fa355416c26a897d9dc40df1d1f2f)
+[2026-12-13T01:08:10.445859+00:00]   [Western Union] US->SV $200: 5 observaciones insertadas. Evidencia: evidence/western_union_us_200_20261213T010712Z.jpg (sha256=78f639a10c5d92843af1310fb68175943d89acba2a72e63325fdc4220f131926)
+[2026-12-13T01:08:10.445869+00:00]   [Western Union] US->SV $500: 5 observaciones insertadas. Evidencia: evidence/western_union_us_500_20261213T010732Z.jpg (sha256=a196c612422652081cc6af2aaa1292d8c5e2313d4a00affc7f501ebdb6b969bc)
+[2026-12-13T01:08:10.445894+00:00] FALLO Western Union: codigo de salida 1:   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 394, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("[role=\"dialog\"]").last to be visible
+    34 × locator resolved to hidden <div role="dialog" tabindex="-1" aria-modal="true" class="modal-overlay" data-modal-element-overlay="" data-modal-close-button-parent="">…</div>
+[2026-12-13T01:08:10.445934+00:00] === Iniciando Ria Money Transfer (ria.py) ===
+[2026-12-13T01:08:57.782919+00:00]   [Ria Money Transfer] Intento 1/3 fallo para corredor US->SV: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+[2026-12-13T01:08:57.782961+00:00]   [Ria Money Transfer] Call log:
+[2026-12-13T01:08:57.782967+00:00]   [Ria Money Transfer]   - waiting for get_by_role("button", name="Select Destination")
+[2026-12-13T01:08:57.782972+00:00]   [Ria Money Transfer] . Reintentando en 5s...
+[2026-12-13T01:08:57.782976+00:00]   [Ria Money Transfer] Intento 2/3 fallo para corredor US->SV: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+[2026-12-13T01:08:57.782980+00:00]   [Ria Money Transfer] Call log:
+[2026-12-13T01:08:57.782984+00:00]   [Ria Money Transfer]   - waiting for get_by_role("button", name="Select Destination")
+[2026-12-13T01:08:57.782989+00:00]   [Ria Money Transfer] . Reintentando en 10s...
+[2026-12-13T01:08:57.783001+00:00] FALLO Ria Money Transfer: codigo de salida 1:            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/frame.py", line 575, in click
+    return await self._channel.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 394, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="Select Destination")
+[2026-12-13T01:08:57.783039+00:00] === Iniciando Xoom (a PayPal service) (xoom.py) ===
+[2026-12-13T01:09:22.710057+00:00]   [Xoom (a PayPal service)] US->SV $100: 15 observaciones insertadas. Evidencia: evidence/xoom_us_100_20261213T010902Z.jpg (sha256=0fe1b9ff44545d91e6039dd1e60c510f559ead1127b1b5682405521c14175d39)
+[2026-12-13T01:09:22.710094+00:00]   [Xoom (a PayPal service)] US->SV $200: 15 observaciones insertadas. Evidencia: evidence/xoom_us_200_20261213T010905Z.jpg (sha256=75cc6e64f245bae8197fdd0fc700433218e2c8851edaa41bf44eeb09d5ae2e05)
+[2026-12-13T01:09:22.710099+00:00]   [Xoom (a PayPal service)] US->SV $500: 15 observaciones insertadas. Evidencia: evidence/xoom_us_500_20261213T010908Z.jpg (sha256=1aa91f1df7fb78c09a98648f8d34db799f0bc4b83e25a8ec3eaf9fc328bfde56)
+[2026-12-13T01:09:22.710102+00:00]   [Xoom (a PayPal service)] CA->SV $100: 8 observaciones insertadas. Evidencia: evidence/xoom_ca_100_20261213T010915Z.jpg (sha256=471cc0e8898dc97c0d27366c1001dfaf80e025dcd2585bc1fe3b0832e7335e46)
+[2026-12-13T01:09:22.710109+00:00]   [Xoom (a PayPal service)] CA->SV $200: 8 observaciones insertadas. Evidencia: evidence/xoom_ca_200_20261213T010918Z.jpg (sha256=cc40418244438991f8efa80e9850ce3239e116c0d1b291a11b0471336936f53a)
+[2026-12-13T01:09:22.710112+00:00]   [Xoom (a PayPal service)] CA->SV $500: 8 observaciones insertadas. Evidencia: evidence/xoom_ca_500_20261213T010921Z.jpg (sha256=5eb4b1bad38ed64541b3cc51114202ddbe7537b395edce17b9f1f45002124f83)
+[2026-12-13T01:09:22.710118+00:00] OK Xoom (a PayPal service): 69 observaciones nuevas
+[2026-12-13T01:09:22.710146+00:00] === Iniciando RemitBee (remitbee.py) ===
+[2026-12-13T01:09:30.767941+00:00]   [RemitBee] CA->SV $100: 4 observaciones insertadas. Evidencia: evidence/remitbee_ca_100_20261213T010925Z.jpg (sha256=ec8ce278d6982fbd3f0a71a9a78c4b39926f6b3e45b2b01c990b1ca7cc69e618)
+[2026-12-13T01:09:30.767979+00:00]   [RemitBee] CA->SV $200: 4 observaciones insertadas. Evidencia: evidence/remitbee_ca_200_20261213T010927Z.jpg (sha256=359383b4760b08fb187d9ad139d2b1599e75b75e6f41953f5354483cff2aaacc)
+[2026-12-13T01:09:30.767985+00:00]   [RemitBee] CA->SV $500: 4 observaciones insertadas. Evidencia: evidence/remitbee_ca_500_20261213T010930Z.jpg (sha256=86654c6f4015830c46856f98cce11f2d17e8e38609b5adbea7ddaf0895f50ea9)
+[2026-12-13T01:09:30.768002+00:00] OK RemitBee: 12 observaciones nuevas
+
+RECORDATORIO: MoneyGram sigue pendiente de muestreo manual (operators.requires_manual_sampling=1) -- su sitio bloquea automatizacion de forma explicita (ver operators.notes, confirmado 2026-08-01). Este orquestador NO lo corre ni lo intenta: no existe collectors/moneygram.py a proposito.
