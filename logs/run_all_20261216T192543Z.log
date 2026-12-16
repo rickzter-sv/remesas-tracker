@@ -1,0 +1,83 @@
+[2026-12-16T19:25:43.746403+00:00] === Iniciando Remitly (remitly.py) ===
+[2026-12-16T19:25:45.550909+00:00]   [Remitly] US->SV: todo ya recolectado hoy, se omite (sin captura nueva de evidencia).
+[2026-12-16T19:25:45.550979+00:00]   [Remitly] CA->SV: todo ya recolectado hoy, se omite (sin captura nueva de evidencia).
+[2026-12-16T19:25:45.550990+00:00] OK Remitly: 0 observaciones nuevas
+[2026-12-16T19:25:45.551022+00:00] === Iniciando Western Union (western_union.py) ===
+[2026-12-16T19:26:25.604535+00:00]   [Western Union] US->SV $100: todo ya recolectado hoy, se omite (sin captura nueva de evidencia).
+[2026-12-16T19:26:25.604584+00:00]   [Western Union] US->SV $200: todo ya recolectado hoy, se omite (sin captura nueva de evidencia).
+[2026-12-16T19:26:25.604590+00:00]   [Western Union] US->SV $500: todo ya recolectado hoy, se omite (sin captura nueva de evidencia).
+[2026-12-16T19:26:25.604613+00:00] FALLO Western Union: codigo de salida 1:   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 394, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("[role=\"dialog\"]").last to be visible
+    33 × locator resolved to hidden <div role="dialog" tabindex="-1" aria-modal="true" class="modal-overlay" data-modal-element-overlay="" data-modal-close-button-parent="">…</div>
+[2026-12-16T19:26:25.604653+00:00] === Iniciando Ria Money Transfer (ria.py) ===
+[2026-12-16T19:27:13.193674+00:00]   [Ria Money Transfer] Intento 1/3 fallo para corredor US->SV: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+[2026-12-16T19:27:13.193720+00:00]   [Ria Money Transfer] Call log:
+[2026-12-16T19:27:13.193725+00:00]   [Ria Money Transfer]   - waiting for get_by_role("button", name="Select Destination")
+[2026-12-16T19:27:13.193729+00:00]   [Ria Money Transfer] . Reintentando en 5s...
+[2026-12-16T19:27:13.193733+00:00]   [Ria Money Transfer] Intento 2/3 fallo para corredor US->SV: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+[2026-12-16T19:27:13.193736+00:00]   [Ria Money Transfer] Call log:
+[2026-12-16T19:27:13.193739+00:00]   [Ria Money Transfer]   - waiting for get_by_role("button", name="Select Destination")
+[2026-12-16T19:27:13.193743+00:00]   [Ria Money Transfer] . Reintentando en 10s...
+[2026-12-16T19:27:13.193770+00:00] FALLO Ria Money Transfer: codigo de salida 1:            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/frame.py", line 575, in click
+    return await self._channel.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 394, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="Select Destination")
+[2026-12-16T19:27:13.193800+00:00] === Iniciando Xoom (a PayPal service) (xoom.py) ===
+[2026-12-16T19:27:29.242903+00:00]   [Xoom (a PayPal service)] US->SV $100: todo ya recolectado hoy, se omite (sin captura nueva de evidencia).
+[2026-12-16T19:27:29.242990+00:00] FALLO Xoom (a PayPal service): codigo de salida 1:            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/frame.py", line 575, in click
+    return await self._channel.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 394, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="Show Fees")
+[2026-12-16T19:27:29.243030+00:00] === Iniciando RemitBee (remitbee.py) ===
+[2026-12-16T19:28:02.667081+00:00]   [RemitBee] CA->SV $100: todo ya recolectado hoy, se omite (sin captura nueva de evidencia).
+[2026-12-16T19:28:02.667155+00:00] FALLO RemitBee: codigo de salida 1:     - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="kVk8jW_rb-cookie-dialog-container kVk8jW_rb-cookie-desktop">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    58 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="kVk8jW_rb-cookie-dialog-container kVk8jW_rb-cookie-desktop">…</div> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+RECORDATORIO: MoneyGram sigue pendiente de muestreo manual (operators.requires_manual_sampling=1) -- su sitio bloquea automatizacion de forma explicita (ver operators.notes, confirmado 2026-08-01). Este orquestador NO lo corre ni lo intenta: no existe collectors/moneygram.py a proposito.
